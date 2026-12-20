@@ -51,5 +51,5 @@ Currently building **WarmKnock**, **ContextOps**, **OpsVault**, **Node-readiness
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sreejesh06&style=flat&color=161B22" alt="Profile views" />
+  <img src="https://count.getloli.com/@:Sreejesh06" alt="Profile views" />
 </p>
