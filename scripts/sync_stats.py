@@ -67,8 +67,8 @@ def update_readme(contributions: int, public_repos: int) -> bool:
         )
 
     replacement = (
-        f"{START_MARKER}**{contributions:,}+ GitHub contributions** across "
-        f"**{public_repos}+ public repositories**{END_MARKER}"
+        f"{START_MARKER}{contributions:,}+ GitHub contributions** across "
+        f"**{public_repos}+ public repositories{END_MARKER}"
     )
     pattern = re.compile(
         rf"{re.escape(START_MARKER)}.*?{re.escape(END_MARKER)}",

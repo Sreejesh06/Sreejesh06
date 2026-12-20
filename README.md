@@ -14,7 +14,7 @@
 
 I build AI-native developer tools, cloud-native infrastructure, distributed systems, and open-source software across the **CNCF** and **Linux Foundation** ecosystems.
 
-* <!-- LIVE-STATS:START -->**1,832+ GitHub contributions** across **72+ public repositories**<!-- LIVE-STATS:END --> in the last year, contributing to **Backenly**, **Kubescape**, **Headlamp**, **Node-readiness-controller**, **Kubeflow**, **Hypernate**, **OpenKruise**, and **AsyncAPI**.
+* **<!-- LIVE-STATS:START -->1,832+ GitHub contributions** across **72+ public repositories<!-- LIVE-STATS:END -->** in the last year, contributing to **Node-readiness-controller**, **Kubescape**, **Headlamp**, **Kubeflow**, **OpenKruise**, **Hypernate**, **AsyncAPI**, and **Backenly**.
 * Creator of **[WarmKnock](https://github.com/Sreejesh06/warmknock)**, a proof-first engineering brief generator and draft-only startup outreach engine with an MCP server and Typst PDF renderer.
 * Creator of **[ContextOps](https://github.com/Sreejesh06/contextOps)**, an AI incident response engine for automated triage and runbook-grounded troubleshooting.
 * Creator of **[OpsVault](https://github.com/Sreejesh06/opsvault)**, an embedded Markdown vault and Neo4j causal graph engine for SRE alert storms, pre-deploy blast radius checks, and runbook drift.
@@ -42,14 +42,14 @@ Currently building **WarmKnock**, **ContextOps**, **OpsVault**, **Node-readiness
   <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat&logo=postgresql&logoColor=4169E1" />
   <img src="https://img.shields.io/badge/Redis-161B22?style=flat&logo=redis&logoColor=FF4438" />
   <img src="https://img.shields.io/badge/Neo4j-161B22?style=flat&logo=neo4j&logoColor=4581C3" />
-  <img src="https://img.shields.io/badge/AWS-161B22?style=flat&logo=amazonwebservices&logoColor=FF9900" />
-  <img src="https://img.shields.io/badge/Azure-161B22?style=flat&logo=microsoftazure&logoColor=0078D4" />
+  <img src="https://raw.githubusercontent.com/Sreejesh06/Sreejesh06/main/badges/aws.svg" alt="AWS" />
+  <img src="https://raw.githubusercontent.com/Sreejesh06/Sreejesh06/main/badges/azure.svg" alt="Azure" />
   <img src="https://img.shields.io/badge/Linux-161B22?style=flat&logo=linux&logoColor=FCC624" />
-  <img src="https://img.shields.io/badge/OpenAI-161B22?style=flat&logo=openai&logoColor=FFFFFF" />
+  <img src="https://raw.githubusercontent.com/Sreejesh06/Sreejesh06/main/badges/openai.svg" alt="OpenAI" />
   <img src="https://img.shields.io/badge/Gemini-161B22?style=flat&logo=googlegemini&logoColor=8E75B2" />
   <img src="https://img.shields.io/badge/Claude-161B22?style=flat&logo=anthropic&logoColor=D97757" />
 </p>
 
 <p align="center">
-  <img src="https://count.getloli.com/@:Sreejesh06" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Sreejesh06&style=flat&color=161B22" alt="Profile views" />
 </p>
