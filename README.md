@@ -1,7 +1,7 @@
 <table width="100%">
   <tr>
     <td align="left">
-      <strong>AI & Cloud-Native Systems Engineer
+      <strong>AI & Cloud-Native Systems Engineer</strong>
     </td>
     <td align="right">
       <a href="https://www.sreejesh06.me/">Portfolio</a> ·
@@ -14,15 +14,17 @@
 
 I build AI-native developer tools, cloud-native infrastructure, distributed systems, and open-source software across the **CNCF** and **Linux Foundation** ecosystems.
 
-* **643+ open-source contributions** across **70+ repositories** in the last year, contributing to **Node-readiness-controller**, **Kubescape**, **Kubeflow**, **Headlamp**, **Hypernate**, **AsyncAPI**, and more.
-* Creator of [**ContextOps**](https://github.com/Sreejesh06/contextOps), an AI-powered incident response platform for automated troubleshooting.
+* <!-- LIVE-STATS:START -->**1,831+ GitHub contributions** across **72+ public repositories**<!-- LIVE-STATS:END --> in the last year, contributing to **Backenly**, **Kubescape**, **Headlamp**, **Node-readiness-controller**, **Kubeflow**, **Hypernate**, **OpenKruise**, and **AsyncAPI**.
+* Creator of **[WarmKnock](https://github.com/Sreejesh06/warmknock)**, a proof-first engineering brief generator and draft-only startup outreach engine with an MCP server and Typst PDF renderer.
+* Creator of **[ContextOps](https://github.com/Sreejesh06/contextOps)**, an AI incident response engine for automated triage and runbook-grounded troubleshooting.
+* Creator of **[OpsVault](https://github.com/Sreejesh06/opsvault)**, an embedded Markdown vault and Neo4j causal graph engine for SRE alert storms, pre-deploy blast radius checks, and runbook drift.
 * Creator of **[Drake](https://github.com/Bit-Aura/drake)**, an AI workflow automation platform and secure MCP proxy for semantic API orchestration.
-* Creator of **[Aegis](https://github.com/Sreejesh06/Aegis)**, an event-driven parametric insurance platform; **Best Web Design** winner at HackBeyond Limits.
+* Creator of **[Aegis](https://github.com/Bit-Aura/Aegis)**, an event-driven parametric income insurance platform; **Best Web Design** winner at HackBeyond Limits.
 * **FOSSEE Research Intern @ IIT Bombay**, contributing to **OsdagBridge** architecture and engineering.
 * Winner of the **Adya AI Hackathon** (₹1 Lakh + PPO), **Top 10/18K** in Guidewire DevTrails, **Google BigCode** Semi-Finalist, and **Top 8** at Dell Enterprise Hackathon.
 * **Technical Lead** at the Center for Innovation (SECE), mentoring **500+ students** in AI, cloud, and open source.
 
-Currently building **Node-readiness-controller**, **Kubescape**, **Orythm**, **Drake**, and **Hypernate**.
+Currently building **WarmKnock**, **ContextOps**, **OpsVault**, **Node-readiness-controller**, **Backenly**, and **Hypernate**.
 
 ### Tech Stack
 
@@ -38,7 +40,10 @@ Currently building **Node-readiness-controller**, **Kubescape**, **Orythm**, **D
   <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat&logo=fastapi&logoColor=009688" />
   <img src="https://img.shields.io/badge/Docker-161B22?style=flat&logo=docker&logoColor=2496ED" />
   <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat&logo=postgresql&logoColor=4169E1" />
+  <img src="https://img.shields.io/badge/Redis-161B22?style=flat&logo=redis&logoColor=FF4438" />
+  <img src="https://img.shields.io/badge/Neo4j-161B22?style=flat&logo=neo4j&logoColor=4581C3" />
   <img src="https://img.shields.io/badge/AWS-161B22?style=flat&logo=amazonwebservices&logoColor=FF9900" />
+  <img src="https://img.shields.io/badge/Azure-161B22?style=flat&logo=microsoftazure&logoColor=0078D4" />
   <img src="https://img.shields.io/badge/Linux-161B22?style=flat&logo=linux&logoColor=FCC624" />
   <img src="https://img.shields.io/badge/OpenAI-161B22?style=flat&logo=openai&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/Gemini-161B22?style=flat&logo=googlegemini&logoColor=8E75B2" />
