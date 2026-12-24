@@ -14,7 +14,7 @@
 
 I build AI-native developer tools, cloud-native infrastructure, distributed systems, and open-source software across the **CNCF** and **Linux Foundation** ecosystems.
 
-* **<!-- LIVE-STATS:START -->2,274+ GitHub contributions** across **73+ public repositories<!-- LIVE-STATS:END -->** in the last year, contributing to **Node-readiness-controller**, **Kubescape**, **Headlamp**, **Kubeflow**, **OpenKruise**, **Hypernate**, **AsyncAPI**, and **Backenly**.
+* **<!-- LIVE-STATS:START -->2,316+ GitHub contributions** across **74+ public repositories<!-- LIVE-STATS:END -->** in the last year, contributing to **Node-readiness-controller**, **Kubescape**, **Headlamp**, **Kubeflow**, **OpenKruise**, **Hypernate**, **AsyncAPI**, and **Backenly**.
 * Creator of **[WarmKnock](https://github.com/Sreejesh06/warmknock)**, a proof-first engineering brief generator and draft-only startup outreach engine with an MCP server and Typst PDF renderer.
 * Creator of **[ContextOps](https://github.com/Sreejesh06/contextOps)**, an AI incident response engine for automated triage and runbook-grounded troubleshooting.
 * Creator of **[OpsVault](https://github.com/Sreejesh06/opsvault)**, an embedded Markdown vault and Neo4j causal graph engine for SRE alert storms, pre-deploy blast radius checks, and runbook drift.
